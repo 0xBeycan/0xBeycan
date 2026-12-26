@@ -17,6 +17,7 @@ type SomeDay = Promise<Beautiful>   // pending
 - LM's
 - TTS — voice synthesis
 - Video models with TTS
+- Motion track models
 
 ## [3.0.0] — Feb 2026
 
